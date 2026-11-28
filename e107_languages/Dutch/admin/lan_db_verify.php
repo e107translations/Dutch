@@ -37,5 +37,6 @@ define("DBVLAN_26", "[x] tabel (-len) heeft (hebben) problemen");
 define("DBVLAN_27", "Tabelinconsistentie");
 define("DBVLAN_28", "Niet toepasbaar");
 define("DBVLAN_RESULT_INCOMPLETE", "Sommige tabellen konden niet worden gecontroleerd, waardoor dit resultaat onvolledig is. Schakel de foutopsporingsmodus in om de reden te achterhalen.");
+define("DBVLAN_EXTENDED_FIELD_REFUSED", "Kolom [x] is niet gecontroleerd: de databasecontrole kon 'user_extended' niet opbouwen met deze kolom erbij.");
 define("DBVLAN_INDEX_REDUNDANT", "Overbodige index");
 define("DBVLAN_INDEX_REDUNDANT_NOTE", "De FULLTEXT-index [x] is gedupliceerd; het schema declareert die al, dus deze kan worden verwijderd.");
