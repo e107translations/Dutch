@@ -32,4 +32,7 @@ define("BANNERLAN_35", "Doorgeklikte IP adressen");
 define("BANNERLAN_36", "Actief:");
 define("BANNERLAN_37", "Begint:");
 define("BANNERLAN_39", "Geen afbeelding aan deze banner toegewezen.");
+define("BANNERLAN_STATS_VISIBILITY", "Zichtbaarheid");
+define("BANNERLAN_STATS_START", "Start");
+define("BANNERLAN_STATS_END", "Stopt");
 
