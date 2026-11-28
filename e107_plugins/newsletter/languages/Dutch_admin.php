@@ -48,3 +48,4 @@ define("NLLAN_64", "Keer terug naar de nieuwsbrief hoofdpagina");
 define("NLLAN_65", "Aanmelders overzicht nieuwsbrief ID");
 define("NLLAN_66", "Je nieuwsbrief abonnee lijst werd opgeschoond.");
 define("NLLAN_REFUSED_TOKEN_MISSING", "De abonnee is niet verwijderd, omdat de link geen beveiligingstoken bevatte. Gebruik de verwijderknop in de abonneelijst in plaats van een bladwijzer of een link op een andere website."); 
+define("NLLAN_DELETE_REFUSED_ISSUES_REMAIN", "De nieuwsbrief is niet verwijderd, omdat er nog edities in staan. Resterende edities: [x]. Verwijder deze eerst, en daarna de nieuwsbrief.");
