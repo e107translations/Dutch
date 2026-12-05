@@ -16,11 +16,11 @@ define("NFLAN_08", "Newsfeeds hoofdpagina");
 define("NFLAN_09", "Creëren newsfeed");
 define("NFLAN_10", "URL naar RSS feed");
 define("NFLAN_11", "Pad naar afbeelding");
-define("NFLAN_12", "Activering");
+define("NFLAN_12", "Activeren");
 define("NFLAN_13", "Nergens (inactief)");
 define("NFLAN_14", "Alleen in menu");
 define("NFLAN_17", "voer &apos;default&apos; in het tekstveld in om de afbeelding in de feed zelf te gebruiken, of het volledige pad naar een eigen afbeelding of niets om geen afbeelding te tonen.");
-define("NFLAN_18", "Bijwerk interval in seconden");
+define("NFLAN_18", "Bijwerk interval (sec.)");
 define("NFLAN_19", "bijv. 3600: de newsfeed wordt eens per uur bijgewerkt");
 define("NFLAN_20", "Alleen op de newsfeed hoofdpagina");
 define("NFLAN_21", "Zowel in het menu als op de newsfeed pagina");
@@ -46,8 +46,8 @@ define("NFLAN_42", "[h=4]Newsfeed titel[/h]
 	
 define("NFLAN_43", "Newsfeed help");
 define("NFLAN_44", "klikken om te bekijken");
-define("NFLAN_45", "Aantal in menu te tonen onderwerpen");
-define("NFLAN_46", "Aantal op hoofdpagina te tonen onderwerpen");
+define("NFLAN_45", "Aantal in menu");
+define("NFLAN_46", "Aantal op hoofdpagina");
 define("NFLAN_47", "0 of blanco om alles te tonen");
 
 define("NFLAN_49", "Kon de RSS data niet omzetten in HTML. Er wordt geen standaard syntax gebruikt");
