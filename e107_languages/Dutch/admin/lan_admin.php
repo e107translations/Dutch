@@ -156,7 +156,7 @@ define("LAN_MANAGE", "Beheren");
 define("LAN_UPDATE", "Bijwerken");
 define("LAN_UPDATES", "Updates");
 define("LAN_INSTALLED","Geinstalleerd");//TODO elsewhere
-define("LAN_LAST_UPDATED","Als laatste bijgewerkt");
+define("LAN_LAST_UPDATED","Bijgewerkt");
 define("LAN_UPDATE_AVAILABLE","Update beschikbaar");
 define("LAN_ADD", "Toevoegen");
 define("LAN_REMOVE", "Verwijder");
