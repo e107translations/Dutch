@@ -162,3 +162,7 @@ define("DBLAN_SITE_FOLDER_CONTENT_REFERENCES", "De inhoud verwijst nog steeds na
 define("DBLAN_SITE_FOLDER_REMOVED", "De map [x] is verwijderd.");
 define("DBLAN_SITE_FOLDER_REMOVE_FAILED", "De map [x] bevat nog steeds bestanden en is niet verwijderd.");
 define("DBLAN_OPTIMIZE_TABLE_FAILED", "Tabel [x] is niet geoptimaliseerd: [y]");
+define("DBLAN_HTTP_CONTENT", "Inhoud via http://");
+define("DBLAN_HTTP_CONTENT_HELP", "Geeft een lijst van de tabellen waarvan de inhoud nog steeds het eigen adres van deze site via http:// bevat, wat browsers blokkeren of waarvoor ze een waarschuwing geven op een HTTPS-site. Er is niets veranderd.");
+define("DBLAN_HTTP_CONTENT_FOUND", "Inhoud bevat nog steeds een van de volgende voorbeelden: [y] in: [x]. Deze vermeldingen moeten handmatig worden bewerkt om https:// of een relatief adres te gebruiken.");
+define("DBLAN_HTTP_CONTENT_NONE", "Geen enkele inhoud in [x] bevat het eigen adres van deze site via http://. Andere plugintabellen en themabestanden zijn niet gecontroleerd.");
