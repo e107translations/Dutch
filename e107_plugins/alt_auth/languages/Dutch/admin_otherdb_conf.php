@@ -24,8 +24,8 @@ define("OTHERDB_LAN_12", "Wachtwoord SALT veld:");
 define("OTHERDB_LAN_13", "(laat leeg indien niet gebruikt)");
 define("OTHERDB_LAN_14", "Email adres Veld:");
 define("OTHERDB_LAN_15", "MySQL - algemene database");
-define('SHOW_COPY_HELP', TRUE);
-define('SHOW_CONVERSION_HELP', TRUE);
+define("SHOW_COPY_HELP", TRUE);
+define("SHOW_CONVERSION_HELP", TRUE);
 define("LAN_AUTHENTICATE_HELP", "Deze authenticatie wordt gebruikt om te valideren tegen een niet E107 database. Het wachtwoord moet worden opgeslagen in een vande ondersteunde formaten.");
 
 
