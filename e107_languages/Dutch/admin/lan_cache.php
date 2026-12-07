@@ -39,3 +39,4 @@ define("CACLAN_27", "Wis browser cache");
 define("CACLAN_28",	"JS/CSS cache");
 define("CACLAN_29",	"Samenvoegen en cachen javascript bestanden en cascading stylesheet bestanden (css)");
 define("CACLAN_30",	"Wis JS/CSS cache");
+define("CACLAN_EMPTY_SOURCE", "Leeg broncode cache");
