@@ -1,0 +1,12 @@
+
+Q>	Wat is het privacyniveau?
+A>	Het privacyniveau bepaalt of e107 zelf contact mag opnemen met e107.org en de downloadsites van het e107-project. Bij de instelling 'Functioneel' (Functional) neemt e107 contact op wanneer een beheerder een actie uitvoert waarvoor dit nodig is, of automatisch voor functies die zijn ingeschakeld. Bij de instelling 'Strikt' (Dark) neemt e107 nooit contact op, zelfs niet op verzoek van een beheerder; functies waarvoor dit contact vereist is, zullen daardoor niet werken. Denk hierbij aan het controleren op updates of het zoeken naar plug-ins, thema's en taalpakketten. Een beheerder met de juiste rechten ('Voorkeuren') kan dit niveau instellen op de pagina 'Privacy', onder 'Instellingen'.
+
+Q>	Wat zijn de schakelaars onder het niveau?
+A>	Elke schakelaar stopt een functie die e107 automatisch uitvoert, zoals het ophalen van nieuws voor het dashboard of het controleren op updates. Het uitschakelen van een functie stopt niet wat een beheerder vraagt: het zoeken naar een plug-in blijft gewoon werken. De controle op core-updates heeft een schakelaar in de voorkeuren en op de pagina Privacy wordt uitgelegd hoe deze is ingesteld. Een geplande taak die een beheerder heeft ingesteld om te controleren op core-updates wordt niet gestopt door die schakelaar; het uitschakelen van de taak in Geplande taken stopt deze wel, net als het Dark-niveau.
+
+Q>	Waar kan ik zien wat e107 contacteert?
+A>	De privacypagina bevat een overzicht, 'Wat e107 contacteert', van elk verzoek dat e107 zelf verstuurt naar e107.org en de downloadsites van het e107-project. De status van elk verzoek is gebaseerd op dezelfde controles die e107 uitvoert voordat het verzoek wordt verzonden: of het toegestaan ​​is binnen het betreffende niveau en – in het geval van een automatisch verzoek – of de bijbehorende instelling is ingeschakeld.
+
+Q>	Zorgt het 'Dark'-niveau ervoor dat mijn site helemaal geen contact meer kan maken met wat dan ook?
+A>	Nee. Dit niveau heeft uitsluitend betrekking op verzoeken die e107 zelf verstuurt naar e107.org en de downloadsites van het e107-project. Het heeft geen betrekking op servers die door een beheerder zijn ingesteld (zoals een mailserver of een inlogprovider), op elementen die door de browser van een bezoeker worden geladen als gevolg van de gebruikte thema's, plug-ins en inhoud, of op verzoeken die door een plug-ijn of thema zelf worden gedaan. In de alinea onder de lijst op de privacypagina wordt toegelicht waar elk van deze zaken wordt geregeld.
