@@ -29,4 +29,4 @@ define("NT_LAN_CB_3", "Geplaatst door");
 define("NT_LAN_CB_4", "IP Adres");
 define("NT_LAN_CB_5", "Bericht");
 define("NT_LAN_CB_6", "Chatbox bericht geplaatst");
-
+define("LAN_PLUGIN_CHATBOX_MENU_PERMISSION", "Chatbox-instellingen en moderators, en het verwijderen van berichten.");
