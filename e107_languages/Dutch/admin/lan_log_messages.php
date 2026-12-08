@@ -364,6 +364,7 @@ define("LAN_AL_PLUGMAN_01", "Plugin geïnstalleerd");
 define("LAN_AL_PLUGMAN_02", "Plugin bijgewerkt");
 define("LAN_AL_PLUGMAN_03", "Plugin verwijderd");
 define("LAN_AL_PLUGMAN_04", "Plugin ververst");
+define("LAN_AL_PLUGMAN_05", "Plugin bestanden verwijderd",
 
 // URL Manager
 //---------------
