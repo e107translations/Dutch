@@ -65,11 +65,28 @@ define("ADMSLAN_62", "Plugin Manager");
 //define("ADMSLAN_68", "Configureren e-mail waarschuwingen");
 
 define("ADMSLAN_71", "Klik hier om de rechten te zien");
-
 define("ADMSLAN_72", "Admin ID: [x] naam: [y] nieuwe rechten: ");
 define("ADMSLAN_73", "Admin ID: [x] naam: [y]");
-
 //define("ADMSLAN_74", "Algemeen");
-
 //define("ADMSLAN_76", "Beheer taalpakketten");
-
+define("ADMSLAN_PERMISSION_FRONTPAGE", "Welke pagina elke gebruikersgroep als eerste te zien krijgt, en waar de leden ervan terechtkomen na het inloggen");
+define("ADMSLAN_PERMISSION_LANGUAGE", "Taalinstellingen en tekst waarmee code aan elke pagina kan worden toegevoegd; biedt controle over de site");
+define("ADMSLAN_PERMISSION_META", "Meta-tags en aangepaste code die aan elke pagina worden toegevoegd, bieden controle over de site");
+define("ADMSLAN_PERMISSION_PREFERENCES", "Elke site-instelling – inclusief wie HTML en scripts mag plaatsen – biedt controle over de site.");
+define("ADMSLAN_PERMISSION_NAVIGATION", "De navigatielinks van de site en de bijbehorende opties, inclusief links die door een plugin worden gegenereerd");
+define("ADMSLAN_PERMISSION_ADMINISTRATORS", "Maak leden beheerder en ken hen rechten toe; dit geeft hen controle over de site");
+define("ADMSLAN_PERMISSION_USERS", "Ledenaccounts, gebruikersklassen en de bijbehorende leden, uitgebreide velden en de lijst met verbannen gebruikers");
+define("ADMSLAN_PERMISSION_USER_MODERATION", "Leden weergeven, toevoegen, verifiëren, verbannen, exporteren en verwijderen, namen en titels bewerken; de lijst met verbannen gebruikers is hiervan uitgesloten");
+define("ADMSLAN_PERMISSION_USER_QUICKADD", "Voeg leden toe en plaats ze in de gebruikersklassen die door deze beheerder worden beheerd");
+define("ADMSLAN_PERMISSION_USER_OPTIONS", "Opties voor leden, zoals het uploaden van een avatar en het verwijderen van niet-geverifieerde accounts");
+define("ADMSLAN_PERMISSION_USER_RANKS", "Ledenrangen toevoegen, wijzigen en verwijderen");
+define("ADMSLAN_PERMISSION_MAIL", "Schrijf, verstuur en beheer mailings naar elk lid of elke groep");
+define("ADMSLAN_PERMISSION_PAGES", "Pagina's en hoofdstukken aanmaken en bewerken");
+define("ADMSLAN_PERMISSION_CUSTOM_MENUS", "Aangepaste menu's maken en bewerken");
+define("ADMSLAN_PERMISSION_UPLOADS", "Bekijk, bewerk en verwijder openbare uploads van leden, en publiceer ze");
+define("ADMSLAN_PERMISSION_CRON", "Geplande taken toevoegen, wijzigen en uitvoeren, inclusief alle systeem- of plugin taken");
+define("ADMSLAN_PERMISSION_SYSTEM_LOGS", "Logvermeldingen bekijken, toevoegen, bewerken en verwijderen, en bepalen wat er in de systeemlogboeken wordt vastgelegd");
+define("ADMSLAN_PERMISSION_COMMENTS", "Reacties bewerken, goedkeuren, blokkeren en verwijderen, en de instellingen voor reacties wijzigen");
+define("ADMSLAN_PERMISSION_MEDIA", "Elk media-item, elke categorie en media-instelling, evenals de avatars van leden");
+define("ADMSLAN_PERMISSION_MENUS", "Waar menus worden getoond en aan wie, de bijbehorende bijschriften en opties, en welke paginas van welke lay-out gebruikmaken");
+define("LAN_PLUGIN_ALT_AUTH_PERMISSION", "Via welke externe server leden inloggen, inclusief de bijbehorende verbindingsgegevens. Dit biedt controle over de site");
