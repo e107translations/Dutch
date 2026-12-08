@@ -26,3 +26,4 @@ define("LAN_PLUGIN_PM_ATTACHMENT", "Bijlage");
 define("LAN_PLUGIN_PM_SIZE", "Grootte");
 define("LAN_PLUGIN_PM_NAV", "Priv&#233; Messenger");
 define("LAN_PLUGIN_PM_UNREAD", "ongelezen");
+define("LAN_PLUGIN_PM_PERMISSION", "Instellingen voor privéberichten, limieten en opschonen, en het lezen van alle berichten van leden.");
