@@ -308,3 +308,6 @@ define("EPL_ADLAN_256", "[x] Overgeslagen (bestaat reeds)");
 define("EPL_ADLAN_257", "Alleen lezen");
 define("EPL_ADLAN_REFUSED_PULL_TOKEN_MISSING", "De plugin is niet bijgewerkt vanuit de Git-repository, omdat de link geen beveiligingstoken bevatte. Start de plugin via de Plugin Manager in plaats van via een bladwijzer of een link op een andere website.");
 define("EPL_ADLAN_REFUSED_BUILD_TOKEN_MISSING", "Er is geen tabeldefinitiebestand geschreven, omdat de link geen beveiligingstoken bevatte. Start de pluginbuilder vanuit het menu Plugins in plaats van via een bladwijzer of een link op een andere site.");
+define("EPL_ADLAN_DELETE_FILES_REFUSED_NO_FOLDER", "Er is niets verwijderd, omdat de map van de plugin niet gevonden is.");
+define("EPL_ADLAN_DELETE_FILES_REFUSED_INSTALLED", "Er is niets verwijderd, omdat de plugin is geïnstalleerd. Verwijder deze eerst; het verwijderingsscherm kan ook de bijbehorende bestanden verwijderen.");
+define("EPL_ADLAN_DELETE_FILES_PARTLY_LEFT", "Sommige bestanden in [x] konden niet worden verwijderd. Controleer de machtigingen van die map en van de bestanden die er nog in staan.");
