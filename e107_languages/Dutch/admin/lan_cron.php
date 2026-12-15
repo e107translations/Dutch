@@ -153,3 +153,4 @@ define("LAN_CRON_SETUP_CONTROL_PANEL", "Bedieningspaneel");
 define("LAN_CRON_SETUP_SCHTASKS_ACCOUNT_NOTE", "Taakplanner voert de opdracht uit onder het account dat u kiest; gebruik een account dat de bestanden van de site kan lezen.");
 define("LAN_CRON_SETUP_CURL_EXE_NOTE", "curl.exe wordt meegeleverd met Windows 10 en latere versies; op oudere systemen kunt u de PHP-opdrachtregeloptie gebruiken.");
 define("LAN_CRON_TOKEN_REGENERATED", "Er is een nieuw cron-token gegenereerd. Werk de opdracht in de scheduler van uw server bij.");
+define("LAN_CRON_SCHEDULE_REFUSED", "Het schema werd niet opgeslagen, omdat het een waarde bevat die niet in de bijbehorende lijsten voorkomt.");
