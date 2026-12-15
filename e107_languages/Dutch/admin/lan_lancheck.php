@@ -22,6 +22,8 @@ define("LAN_CHECK_16", "Origineel bestand");
 define("LAN_CHECK_17", "Er is een schrijfprobleem opgetreden bij het opslaan van het bestand.");
 define("LAN_CHECK_18", "Taalbestanden in het standaardformaat zijn voor deze plugin/dit thema niet beschikbaar.");
 define("LAN_CHECK_19", "Non-UTF-8 tekens aangetroffen!"); 
+define("LAN_CHECK_PARSE_ERROR", "PHP kan dit bestand niet verwerken, waardoor e107 het in de huidige vorm niet kan laden: [x]"); 
+define("LAN_CHECK_PARSE_UNCHECKED", "Verify kon niet controleren of PHP deze bestanden kan verwerken, omdat PHP [x] op deze server daar geen uitsluitsel over kan geven."); 
 define("LAN_CHECK_20", "Aanmaken taalpakket");
 define("LAN_CHECK_21", "Verifiëer opnieuw");
 //define("LAN_CHECK_22", "Theme");  LAN_THEME
@@ -51,9 +53,10 @@ define("LANG_LAN_117", "Voordat je bijdraagt met je taalpakket graag de nog best
 define("LANG_LAN_119", "Controleer dat CORE_LC en CORE_LC2 waardes hebben in [x] en probeer nog een keer.");
 define("LANG_LAN_120", "Zorg ervoor dat je de standaard folder namen gebruikt in e107_config.php (b.v. e107_languages/, e107_plugins/ etc.) en probeer nog een keer.");
 define("LANG_LAN_156", "[x] ontbrekende bestand(en)");
-define("LANG_LAN_157", "[x] ontbrekende/ongeldige zin(nen)");
-define("LANG_LAN_158", "[x] bestanden) met BOM/ongeldige tekens");
-define("LANG_LAN_159", "[x] niet-UTF8 zin(nen)");
+define("LANG_LAN_157", "[x] ontbrekende/ongeldige regel(s)");
+define("LANG_LAN_158", "[x] bestand(en) met BOM en/of ongeldige tekens");
+define("LANG_LAN_159", "[x] geen UTF8 regel(s)");
+define("LANG_LAN_PARSE_ERRORS", "[x] bestand(en) die PHP niet kan verwerken");
 define("LANG_LAN_160", "Tip: open het [x]-tabblad om de betreffende bestanden/sleutels te bekijken. Schakel [y] in [z] in om deze controle te omzeilen en het pakket toch te genereren.");
 define("LANG_LAN_AGR", "Notitie: Als je op deze manier de bestanden vertaald ben je verplicht je taalpakketten te delen met de e107 gemeenschap.");
 define("LANG_LAN_REFUSED_TOKEN_MISSING", "Die taalcontrole is niet uitgevoerd, omdat de link geen beveiligingstoken bevatte. Start de controle vanuit de lijst met taalpakketten in plaats van via een bladwijzer of een link op een andere website.");
