@@ -21,4 +21,5 @@ define("LAN_DL_NT_04", "Klik [here] om de meldingen over niet werkende downloads
 
 // Latest (e_dashboard)
 define("LAN_DL_LATEST_01", "Downloads melding");
+define("LAN_PLUGIN_DOWNLOAD_PERMISSION", "Downloads en hun categorie&#235;n, mirrors, limieten, instellingen en meldingen over mislukte downloads");
 
