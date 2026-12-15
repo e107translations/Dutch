@@ -103,6 +103,7 @@ define("EXTLAN_84", "Help Tip");
  
 define("EXTLAN_86", "User Extended Column deleted from table"); 
 define("EXTLAN_87", "Sort values"); 
+define("EXTLAN_INCLUDE_TEXT_SCRIPT_REFUSED", "Alleen leden van de klasse die &lt;script&gt;- en soortgelijke tags mogen plaatsen, kunnen velden opslaan die tekst bevatten die niet louter een lijst met tagparameters is, of die een \'event handler\' (zoals \'onfocus\'), een \'data-*\'-parameter, of een adres dat begint met \'javascript:\', \'vbscript:\' of \'data:\' bevat."); 
 
 //textbox
 define("EXTLAN_HELP_1", "<b><i>Parameters:</i></b><br />size - lengte van het veld<br />maxlength - max lengte van veld<br /><br />class - CSS klasse van veld<br />style - CSS style tekst<br /><br />regex - regex validatie code<br />regexfail - validatie foutboodschap ");
