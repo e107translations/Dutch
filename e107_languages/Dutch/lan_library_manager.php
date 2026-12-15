@@ -16,7 +16,6 @@ define('LAN_LIBRARY_MANAGER_08', 'onverenigbare afhankelijkheid');
 define('LAN_LIBRARY_MANAGER_09', 'niet gevonden');
 define('LAN_LIBRARY_MANAGER_10', 'niet gedetecteerd');
 define('LAN_LIBRARY_MANAGER_11', 'niet ondersteund');
-
 define('LAN_LIBRARY_MANAGER_12', 'Lijst');
 define('LAN_LIBRARY_MANAGER_13', 'Scripts');
 define('LAN_LIBRARY_MANAGER_14', 'Versie');
@@ -38,3 +37,4 @@ define('LAN_LIBRARY_MANAGER_29', 'Script plaats');
 define('LAN_LIBRARY_MANAGER_30', 'CDN instellingen');
 define('LAN_LIBRARY_MANAGER_31', 'Gebruik CDN voor core scripts');
 define('LAN_LIBRARY_MANAGER_32', 'CDN provider');
+define('LAN_LIBRARY_MANAGER_FRONT_END', 'Front end: [x]');
