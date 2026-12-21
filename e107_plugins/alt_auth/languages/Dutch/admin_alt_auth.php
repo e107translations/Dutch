@@ -105,4 +105,16 @@ define("LAN_ALT_UPDATED", "Instellingen bijgewerkt");
 define("LAN_ALT_AUTH_HELP", "Dit zijn de gebruikelijke instellingen voor alle authenticatie methodes, en bepalend hoe acties worden ondernomen<br /><br /> De uitgebreide gebruikersvelden selectie bepaald welke <i>mogen</i> worden toegevoegd/bijgewerkt wanneer een gebruiker inlogt - verdere configuratie is noodzakelijk voor de specifieke authorisatie methode.");
 define("LAN_ALT_VALIDATE_HELP", "Je kunt de instellingen controleren gebruikmakend van de \"Test Database Toegang\" sectie om een gebruiker te valideren - dit gebruikt het identiek gelijke proces wanneer een gebruiker inlogt, en bevestigt wanneer de instellingen juist zijn.<br /> Wanneer je enkele parameters hebt ingesteld voor kopieëren naar gebruikerstabel bij succesvol inloggen, worden deze ook opgesomd.");
 define("LAN_ALT_COPY_HELP", "Je kunt velden selecteren om te kopieëren vanuit de externe database naar de gebruikersdatabase door de juiste benaming in te geven. <br /><br />");
-define("LAN_ALT_CONVERSION_HELP", "Voor sommige velden; de drop-down box aan de rechterkant van het invoerveld veld selecteert een conversie die kan worden toegepast op het uitlezen van waarde uit de externe database; wanneer \"geen\" is geselecteerd, wordt de waarde gekopieerd zoals ontvangen. Conversies zijn: <br /> <b> TRUE / FALSE </ b> - de woorden \"TRUE \"en\" FALSE \"(en hun lagere / hoofdletter equivalenten) worden geconverteerd naar de Booleans 1 en nul <. br /> <b> Hoofdletters </ b> - Alle letters worden omgezet in hoofdletters <br /> <b> Kleine letters </ b> - Alle letters worden omgezet naar kleine letters <br /> <b> Hoofdletter eerst </ b> - het eerste teken wordt omgezet in hoofdletters <br /> <b> Hoofdletter woorden </ b> - de eerste letter van elk woord wordt omgezet in hoofdletters <br /> <br /> <br />");
+define("LAN_ALT_CONVERSION_HELP", "Voor sommige velden kan via het keuzemenu rechts van het invoerveld een conversie worden geselecteerd die wordt toegepast op de waarde die uit de externe database wordt gelezen; als 'geen' (none) is gekozen, wordt de waarde ongewijzigd overgenomen. De mogelijke conversies zijn:<br />
+
+<b>TRUE/FALSE</b> - de woorden 'TRUE' en 'FALSE' (inclusief varianten met kleine letters of gemengd hoofdlettergebruik) worden omgezet naar de Booleaanse waarden 1 en 0.<br />
+
+<b>Hoofdletters</b> - Alle letters worden omgezet naar hoofdletters.<br />
+
+<b>Kleine letters</b> - Alle letters worden omgezet naar kleine letters.<br />
+
+<b>Eerste letter hoofdletter</b> - Het eerste teken wordt omgezet naar een hoofdletter.<br />
+
+<b>Eerste letter van elk woord hoofdletter</b> - De eerste letter van elk woord wordt omgezet naar een hoofdletter.<br />
+
+<br /> ");
