@@ -9,8 +9,6 @@
 |     $Author: Yvalni, Tgtje $
 +----------------------------------------------------------------------------+
 */
-
-
 define("EXTLAN_1", "Naam");
 define("EXTLAN_2", "Type");
 define("EXTLAN_3", "Waarden");
@@ -20,7 +18,6 @@ define("EXTLAN_6", "Leestoegang");
 define("EXTLAN_7", "Schrijftoegang");
 define("EXTLAN_8", "Actie");
 define("EXTLAN_9", "Uitgebreide gebruikersvelden");
-
 define("EXTLAN_10", "Veldnaam");
 define("EXTLAN_11", "Dit is de naam van het veld zoals dat in de tabel wordt opgeslagen, het moet een unieke naam zijn");
 define("EXTLAN_12", "Veldtekst");
@@ -43,7 +40,7 @@ define("EXTLAN_28", "Geen uitgebreide velden gedefinieerd");
 define("EXTLAN_29", "Uitgebreide gebruikersvelden opgeslagen.");
 define("EXTLAN_30", "Uitgebreide velden verwijderd");
 define("EXTLAN_31", "Categorielabel");
-define("EXTLAN_32", "Dit is het label van het veld zoals weergegeven op de pagina (gebruiker) Instellingen. Taal constanten zijn toegestaan."); //todo
+define("EXTLAN_32", "Dit is het label van het veld zoals weergegeven op de pagina (gebruiker) Instellingen. Taal constanten zijn toegestaan.");
 define("EXTLAN_33", "Annuleren bewerken");
 define("EXTLAN_34", "Uitgebreide velden");
 define("EXTLAN_35", "Categorieën");
@@ -72,16 +69,12 @@ define("EXTLAN_57", "Geactiveerd");
 define("EXTLAN_58", "Niet geactiveerd");
 define("EXTLAN_59", "Activeren");
 define("EXTLAN_60", "Deactiveren");
-define("EXTLAN_61", "Geen");
-
 define("EXTLAN_62", "Tabel");
 define("EXTLAN_63", "Veld id");
 define("EXTLAN_64", "Toon waarde");
-
 define("EXTLAN_65", "Nee - wordt niet getoond op aanmeldpagina");
 define("EXTLAN_66", "Ja - wordt getoond op aanmeldpagina");
 define("EXTLAN_67", "Nee - tonen op aanmeldpagina");
-
 define("EXTLAN_68", "Veld:");
 define("EXTLAN_69", "is geactiveerd");
 define("EXTLAN_70", "FOUT!! Veld:");
@@ -93,33 +86,21 @@ define("EXTLAN_75", "Fout bij toevoegen veld aan database.");
 define("EXTLAN_76", "Ongeldig(e) teken(s) in veldnaam - alleen A-Z, a-z, 0-9 en _ toegestaan.");
 define("EXTLAN_77", "Categorie niet verwijderd. De volgende velden in de categorie moeten eerst verwijderd worden: ");
 define("EXTLAN_78", "Kan de file [x] niet vinden welke nodig is om de data tabel te creëeren");
-
 define("EXTLAN_79", "Label");
 define("EXTLAN_80", "Validatie fout - gestopt.");
-define("EXTLAN_81", "Voeg extra veld toe");  
-define("EXTLAN_82", "Waarden"); 
-define("EXTLAN_83", "Voorbeeldtekst"); 
-define("EXTLAN_84", "Help Tip"); 
- 
-define("EXTLAN_86", "User Extended Column deleted from table"); 
-define("EXTLAN_87", "Sort values"); 
-
-//textbox
+define("EXTLAN_81", "Voeg extra veld toe");
+define("EXTLAN_82", "Waarden");
+define("EXTLAN_83", "Voorbeeldtekst");
+define("EXTLAN_84", "Help Tip");
+define("EXTLAN_86", "User Extended Column deleted from table");
+define("EXTLAN_87", "Sort values");
+define("EXTLAN_INCLUDE_TEXT_SCRIPT_REFUSED", "Alleen leden van de klasse die &lt;script&gt;- en soortgelijke tags mogen plaatsen, kunnen velden opslaan die tekst bevatten die niet louter een lijst met tagparameters is, of die een \\'event handler\\' (zoals \\'onfocus\\'), een \\'data-*\\'-parameter, of een adres dat begint met \\'javascript:\\', \\'vbscript:\\' of \\'data:\\' bevat.");
 define("EXTLAN_HELP_1", "<b><i>Parameters:</i></b><br />size - lengte van het veld<br />maxlength - max lengte van veld<br /><br />class - CSS klasse van veld<br />style - CSS style tekst<br /><br />regex - regex validatie code<br />regexfail - validatie foutboodschap ");
-//radio buttons
 define("EXTLAN_HELP_2", "Dit wordt de radioknop hulptekst");
-//dropdown
 define("EXTLAN_HELP_3", "Dit wordt de uitklapbox hulptekst");
-//db field
 define("EXTLAN_HELP_4", "<b><i>Waarden:</i></b><br />Er moeten ALTIJD drie waarden worden opgegeven:<br /><ol><li>dbtable</li><li>veld bevat id</li><li>veld bevat waarde</li></ol><br />");
-//textarea
 define("EXTLAN_HELP_5", "Dit wordt de Textarea hulptekst");
-//integer
 define("EXTLAN_HELP_6", "Dit wordt de Integer hulptekst");
-//Id
-define("EXTLAN_HELP_7", "Dit wordt de datum hulptekst"); //todo
-// Language
+define("EXTLAN_HELP_7", "Dit wordt de datum hulptekst");
 define("EXTLAN_HELP_8", "Toestaan dat een lid een geïnstalleerde taal kiest");
-// Predefined list
-define("EXTLAN_HELP_9", "Specificeer een vooraf gedefiniëerde lijst. De veld waarde selecteert het type lijst - op dit moment is slechts 'tijdzones'  een geldige opgave"); //Todo, beter vertalen a.j.b: Specify a predefined list. The value field selects the type of list - at present only \"timezones\" is a valid entry
-
+define("EXTLAN_HELP_9", "Specificeer een vooraf gedefiniëerde lijst. De veld waarde selecteert het type lijst - op dit moment is slechts 'tijdzones'  een geldige opgave");
