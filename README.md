@@ -9,7 +9,7 @@ work in progress
 <b>NOTE : this build differs from the STABLE versions !!!</b>
 for 2.3.14 see other branch or download the release.
 
-Nederlandse DEFINE-modus bestandsvertalingsmodus voor: MASTER (github dev) 
+Nederlandse DEFINE-modus bestandsvertaling voor: MASTER (github dev) 
 werk in uitvoering 
 (Array-vertalingsmodus (testfase) zal beschikbaar zijn wanneer 2.4.x wordt uitgebracht) 
 <b>LET OP: deze build verschilt van de STABIELE versies!!!</b>
