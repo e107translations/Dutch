@@ -9,19 +9,16 @@
 |     $Author: Yvalni, Tgtje $
 +----------------------------------------------------------------------------+
 */
-
 define("LAN_SOCIAL_ADMIN_00", "Applicaties");
 define("LAN_SOCIAL_ADMIN_01", "Paginas");
-define("LAN_SOCIAL_ADMIN_02", "Social Aanmelden/Login"); //tab
-define("LAN_SOCIAL_ADMIN_03", "Aanmelden/Login");   //balk
+define("LAN_SOCIAL_ADMIN_02", "Social Aanmelden/Login");
+define("LAN_SOCIAL_ADMIN_03", "Aanmelden/Login");
 define("LAN_SOCIAL_ADMIN_04", "Provider");
 define("LAN_SOCIAL_ADMIN_05", "Sleutel/ID");
 define("LAN_SOCIAL_ADMIN_06", "Geheim");
 define("LAN_SOCIAL_ADMIN_07", "Sta gebruikers toe aan te melden/inloggen met hun social media accounts. Wanneer ingeschakeld, zal deze optie het aanmelden/inloggen blijven toestaan, ook wanneer het registratie systeem van de website is uitgeschakeld.");
-//define("LAN_SOCIAL_ADMIN_08", "Let Op : Normaliter zul je een ID en een geheime sleutel moeten verkrijgen van je provider(s).n\Klik op de (applicatie) blauwe links om te kunnen configureren. \n\nJe kunt de configuratie testen middels de volgende URL");
-//define("LAN_SOCIAL_ADMIN_09", "Je callback URL is: ");
 define("LAN_SOCIAL_ADMIN_10", "Verkrijg Sleutel bij je provider");
-define("LAN_SOCIAL_ADMIN_11", "Je"); //jouw
+define("LAN_SOCIAL_ADMIN_11", "Je");
 define("LAN_SOCIAL_ADMIN_12", "pagina");
 define("LAN_SOCIAL_ADMIN_13", "Gebruikt door enkele themas om een link te maken naar jouw ");
 define("LAN_SOCIAL_ADMIN_14", "Delen");
@@ -53,7 +50,7 @@ define("LAN_SOCIAL_ADMIN_39", "Providers");
 define("LAN_SOCIAL_ADMIN_40", "Bijwerken gebruikersnaam");
 define("LAN_SOCIAL_ADMIN_41", "Bijwerken gebruikers Avatar");
 define("LAN_SOCIAL_ADMIN_42", "Aangepaste afbeelding");
-define("LAN_SOCIAL_ADMIN_43","Een [database update] is noodzakelijk om deze plugin te kunnen blijven gebruiken.");
+define("LAN_SOCIAL_ADMIN_43", "Een [database update] is noodzakelijk om deze plugin te kunnen blijven gebruiken.");
 define("LAN_SOCIAL_ADMIN_44", "Voeg een nieuwe provider toe");
 define("LAN_SOCIAL_ADMIN_45", "Deze social login providers zijn momenteel geconfigureerd.\nWanneer de master switch [b]Configuratie Login Providers[/b] in AAN stand is, zal elke provider in deze tabel, welke ook op AAN staan, ook gebruikt mogen worden voor gebruikers registratie en inloggen. Wanneer je een veld van een provider leeg maakt en opslaat, verplaatst het naar de [b]Voeg een nieuwe provider toe[/b] sectie.");
 define("LAN_SOCIAL_ADMIN_46", "Dit zijn de beschikbare social login providers, welke nog niet zijn geconfigureerd. Wanneer je hier een provider toevoegt en configureert (ZET AAN) , zal dit worden verplaatst naar de [b]Configuratie Login Providers[/b] sectie.");
@@ -64,3 +61,4 @@ define("LAN_SOCIAL_ADMIN_50", "Aan- of uitschakelen van de social login test pag
 define("LAN_SOCIAL_ADMIN_08", "Opmerking: in de meeste gevallen heb je een applicatie-ID en geheime sleutel nodig van sociale login-providers.\nAls de naam van een provider een link is, zou die link je naar de configuratiedocumentatie van de login-applicatie moeten leiden.\n\nU kunt uw configuratie met de volgende URL na het inschakelen van de optie [b]Test Page[/b] optie:");
 define("LAN_SOCIAL_ADMIN_09", "De callback URL is: ");
 define("LAN_SOCIAL_ADMIN_51", "Social Login Systeem");
+define("LAN_SOCIAL_ADMIN_MAIN_ADMIN_SETS_SERVER", "Aanbieders voor inloggen via sociale media, sociale links van de site, en instellingen voor delen en widgets");
