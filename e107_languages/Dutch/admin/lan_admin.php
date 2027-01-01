@@ -204,6 +204,7 @@ define("LAN_DEFAULT_TABLE_DATA","Toevoegen standaard tabel data aan tabel:");
 define("LAN_CONFDELETE", "Bevestig verwijderen");
 define("LAN_PLUGIN", "Plugin");
 define("LAN_PLUGIN_FOLDER","Plugin Map");
+define("LAN_PLUGIN_FOLDER_NOT_FOUND", "Er is niets veranderd, omdat de pluginsmap geen map met die naam bevat.");
 define("LAN_THEMES","Themas");
 define("LAN_THEME","Thema"); 
 define("LAN_CORE","Basissysteem");
